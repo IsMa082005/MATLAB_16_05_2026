@@ -1,0 +1,3 @@
+function [resultado]= suma(n1, n2)
+resultado = n1 + n2;
+end
